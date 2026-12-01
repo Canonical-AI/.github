@@ -1,14 +1,14 @@
-Welcome!
+# Canonic
 
-# Canonical
+[Canonic](https://github.com/Canonical-AI/canonic) is an open-source, local-first Markdown editor. Write notes, drafts, and project docs in a folder you own, and save checkpoints with built-in Git history. Your `.md` files stay readable in other editors.
 
-Canonical is a product artifact creation platform. kindof like GitHub and VSCode but for product managers. Canonical's beautiful artifact editor lets anyone in the non-coding end of software development create and manage product artifacts to share with teammates and stakeholders. 
+[Download the alpha](https://github.com/Canonical-AI/canonic/releases/latest) · [Read the usage guide](https://github.com/Canonical-AI/canonic/blob/main/docs/HOWTO.md) · [Report an issue](https://github.com/Canonical-AI/canonic/issues)
 
+## Repositories
 
-## Get started
-
-Canonical is currently in beta. See the live demo at [Canonical-Beta]([https://canonical-dev-b6afd.firebaseapp.com/](https://canonical-prod.web.app/document/7Smjq3YGDK2YW2ULrbMv?v=1.0.0) and sign up for your own personal project
-
-## Special Thanks
-
-Canonical wouldn't be possible without the amazing markdown editor framework [Milkdown](https://milkdown.dev/)
+| Project | What's here |
+| --- | --- |
+| [Canonic](https://github.com/Canonical-AI/canonic) | MIT-licensed desktop app built with Rust and Tauri. Start here to use or contribute to the editor. |
+| [Canonic Skill](https://github.com/Canonical-AI/canonic-skill) | Optional integration that lets coding agents send Markdown documents to Canonic for review. |
+| [Homebrew tap](https://github.com/Canonical-AI/homebrew-tap) | Homebrew packaging for Canonic. |
+| [Website source](https://github.com/Canonical-AI/canonical-marketing) | Source for the Canonic website. |
